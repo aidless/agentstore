@@ -15,6 +15,7 @@ concurrency:
 
 jobs:
   test:
+    timeout-minutes: 30
     name: py${{ matrix.python-version }}
     runs-on: ubuntu-latest
     strategy:
